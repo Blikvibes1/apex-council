@@ -1,0 +1,12 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+.env
+logs/*
+reports/*
+memory/*
+data/usage.json
+*.zip
+.venv
+venv

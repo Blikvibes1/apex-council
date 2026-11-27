@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+data/.session_secret
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+logs/
+reports/
+memory/
+*.log
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store

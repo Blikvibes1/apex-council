@@ -1,0 +1,17 @@
+# Optional — demo and web UI run with ZERO installs (stdlib only)
+# Install these for a better experience:
+
+# CLI niceties
+rich>=13.0.0
+
+# Live LLM mode
+langchain>=0.3.0
+langchain-openai>=0.2.0
+langchain-core>=0.3.0
+langgraph>=0.2.0
+
+# Better web search (stdlib fallback exists without this)
+duckduckgo-search>=6.0.0
+
+# Env file loading (optional; config also reads .env manually)
+python-dotenv>=1.0.0

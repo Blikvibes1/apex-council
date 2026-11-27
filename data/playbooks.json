@@ -1,0 +1,30 @@
+[
+  {
+    "id": "cs_overload",
+    "name": "Customer Success overload",
+    "problem": "Our customer success team is drowning in tickets, response times are slipping, and churn risk is rising. Design a practical AI-enabled intervention.",
+    "context": "B2B SaaS. Mixed tools (CRM + helpdesk + docs). Leadership wants ROI within two quarters.",
+    "deliverable": "strategy_memo"
+  },
+  {
+    "id": "pricing_redesign",
+    "name": "Pricing redesign",
+    "problem": "Our pricing is outdated and sales discounting is eroding margin. Propose a clearer packaging and pricing strategy.",
+    "context": "Subscription business. Three tiers. High discount variance.",
+    "deliverable": "pricing_proposal"
+  },
+  {
+    "id": "ops_risk",
+    "name": "Operational risk brief",
+    "problem": "We need a clear view of operational risks in our delivery process and what to fix first.",
+    "context": "Growing headcount. Process debt. Limited instrumentation.",
+    "deliverable": "risk_brief"
+  },
+  {
+    "id": "90_day_roadmap",
+    "name": "90-day roadmap",
+    "problem": "Build a 90-day execution roadmap to improve retention and reduce support load.",
+    "context": "Prioritize speed to value and measurable KPIs.",
+    "deliverable": "roadmap"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "client_id": "pro-client",
+  "created": "2026-10-30T15:31:23.808316",
+  "engagements": [
+    {
+      "id": "70a296a5ca02",
+      "timestamp": "2026-10-30T15:31:23.808403",
+      "problem": "Test problem",
+      "synthesis": "## Diagnosis\nHello",
+      "deliverable": "roadmap",
+      "score": 0.0,
+      "version": 1,
+      "approved": false,
+      "comments": [],
+      "assumptions": [],
+      "dissent": "",
+      "citations": [],
+      "intake": {},
+      "share_token": "U4thhMy624LdPPAn1tpWVA"
+    },
+    {
+      "id": "593e1483e5ee",
+      "timestamp": "2026-10-30T15:31:33.149481",
+      "problem": "Test problem",
+      "synthesis": "## Diagnosis\nHello",
+      "deliverable": "roadmap",
+      "score": 0.0,
+      "version": 2,
+      "approved": false,
+      "comments": [],
+      "assumptions": [],
+      "dissent": "",
+      "citations": [],
+      "intake": {},
+      "share_token": "193ZiYCDfUxP43lJVu0kMg"
+    }
+  ],
+  "kpis": [],
+  "notes": ""
+}
